@@ -140,6 +140,8 @@ Marketing is being rewired by AI, and I'm rebuilding how I work around it. This 
 
 [![GitHub](https://img.shields.io/badge/GitHub-Pankajsinghbargali-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pankajsinghbargali)
 [![Bargali AI](https://img.shields.io/badge/Bargali_AI-bargali.ai.studio-DD2476?style=for-the-badge)](https://bargali.ai.studio)
+[![Instagram](https://img.shields.io/badge/Instagram-@pankajsinghbargali-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/pankajsinghbargali)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/918607745499)
 [![Email](https://img.shields.io/badge/Email-pankajsinghbargali@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pankajsinghbargali@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Bargali_AI-4A00E0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bargali.ai.studio)
 
