@@ -99,6 +99,23 @@ Marketing is being rewired by AI, and I'm rebuilding how I work around it. This 
 
 ---
 
+## 📌 Best Tools I Use & Recommend
+
+Battle-tested stack of a performance marketer — free tiers first, paid only where it earns its keep.
+
+**Paid Ads:** ![Meta Ads](https://img.shields.io/badge/Meta%20Ads-1877F2?style=flat) ![Google Ads](https://img.shields.io/badge/Google%20Ads-4285F4?style=flat) — where the budgets I manage actually run.
+**Analytics:** ![GA4](https://img.shields.io/badge/GA4-F9AB00?style=flat) ![GTM](https://img.shields.io/badge/GTM-34A853?style=flat) ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-669DF6?style=flat) — a complete, free measurement stack.
+**SEO:** ![SEMrush](https://img.shields.io/badge/SEMrush-FF642D?style=flat) ![Surfer SEO](https://img.shields.io/badge/Surfer%20SEO-1B1B1F?style=flat) ![Search Console](https://img.shields.io/badge/Search%20Console-458CF5?style=flat) — research, audits and on-page scoring.
+**AI Visibility:** ![SEMrush AI Toolkit](https://img.shields.io/badge/SEMrush%20AI%20Toolkit-FF642D?style=flat) ![Otterly.AI](https://img.shields.io/badge/Otterly.AI-5B5BD6?style=flat) — tracking brand presence inside ChatGPT and AI answers.
+**CRM & Lifecycle:** ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat) ![Zoho CRM](https://img.shields.io/badge/Zoho%20CRM-E42527?style=flat) ![Klaviyo](https://img.shields.io/badge/Klaviyo-000000?style=flat) ![Mailchimp](https://img.shields.io/badge/Mailchimp-FFE01B?style=flat) — pipelines and flows, from free tiers up.
+**Automation:** ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat) ![Make](https://img.shields.io/badge/Make-6D00CC?style=flat) ![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=flat) — lead routing, reporting and WhatsApp workflows.
+**AI Assistants:** ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=flat) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat) ![Perplexity](https://img.shields.io/badge/Perplexity-20808D?style=flat) — copy, analysis and cited research.
+**Creative:** ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat) ![CapCut](https://img.shields.io/badge/CapCut-000000?style=flat) — ads, decks and Reels without a design team.
+
+_Full guide with verified pricing (checked 7 Dec 2026) lives in my `marketing-skills-for-marketers` repo._
+
+---
+
 ## ⭐ 📌 Featured Work
 
 ### 🤖 [Bargali AI](https://bargali.ai.studio)
