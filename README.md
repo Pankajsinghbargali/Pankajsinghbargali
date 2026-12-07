@@ -207,6 +207,12 @@ Open-source systems I'm building in the open — real workflows from real campai
 
 🚀 **7 public repositories** — building marketing systems in the open, one repo at a time. ⭐ Star a repo from **My Repositories** above to follow along.
 
+<div align="center">
+
+<img src="https://github-readme-stats.shion.dev/api?username=Pankajsinghbargali&theme=radical&show_icons=true" alt="GitHub Stats" />
+
+</div>
+
 ---
 
 ## 🙌 Huge Shoutout
