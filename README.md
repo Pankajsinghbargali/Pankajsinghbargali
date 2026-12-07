@@ -148,6 +148,9 @@ Open-source systems I'm building in the open — real workflows from real campai
 | 🚀 [marketing-skills-for-marketers](https://github.com/Pankajsinghbargali/marketing-skills-for-marketers) | Original marketing skills for AI agents — SEO, ads, CRO, copy, analytics, automation and more, with a verified tools guide |
 | 🏠 [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation) | Complete real-estate automation — WhatsApp flows, call flows, listing verification, image standards and n8n workflows |
 | 📱 [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation) | Social media automation — playbooks, best tools, and workflows across Instagram, LinkedIn, Facebook, YouTube and X |
+| ⚡ [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers) | Complete automation hub for marketers: ad publishing, ads account setup, central dashboard, AI agents, voice agents, import-ready n8n workflows |
+| 🤖 [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing) | AI in Marketing: OpenAI, Gemini, Claude, DeepSeek, Qwen, Kimi & GLM compared with real API costs, 27-prompt library, local AI with Hermes, n8n workflows & skills |
+| 🌐 [marketing-ecosystem](https://github.com/Pankajsinghbargali/marketing-ecosystem) | The hub: ek jagah se poora ecosystem — saari 5 repos, Start Here, learning paths, master router skill |
 
 ⭐ Star a repo to follow along — more systems landing as I build them.
 
