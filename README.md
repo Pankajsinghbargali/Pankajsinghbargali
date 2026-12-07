@@ -14,8 +14,7 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Pankajsinghbargali&label=Profile%20Views&color=DD2476&style=for-the-badge)
 ![GitHub Followers](https://img.shields.io/github/followers/Pankajsinghbargali?label=Followers&style=for-the-badge&color=8E2DE2)
-![Location](https://img.shields.io/badge/Based_in-Bhiwadi%20%2F%20NCR%2C%20India-FF512F?style=for-the-badge)
-![Open to Work](https://img.shields.io/badge/Open_to-Manager--Level%20Roles-00C853?style=for-the-badge)
+![Location](https://img.shields.io/badge/Based_in-India-FF512F?style=for-the-badge)
 
 </div>
 
@@ -23,13 +22,12 @@
 
 ## 🌈 👋 About Me
 
-I'm **Pankaj Singh** — a performance & growth marketer with **7+ years** of experience across **luxury real estate, travel and B2B**.
+I'm **Pankaj Singh** — a performance & growth marketer in digital marketing **since 2018**, working across **luxury real estate, travel and B2B**.
 
 My work sits at the intersection of paid media, funnels and analytics: I plan, launch and scale campaigns on Meta & Google, then optimise the full journey — creative, landing page, CRM and retention.
 
 - 🎓 **MBA (Marketing)** + **BCA** — a marketer who is comfortable with data, dashboards and a bit of code
-- 📍 Based in **Bhiwadi / NCR, India**
-- 🎯 Currently open to **manager-level performance marketing roles** — NCR or remote
+- 📍 Based in **India**
 - 💡 I care about the full funnel: click → lead → customer → repeat revenue
 
 ---
@@ -102,7 +100,6 @@ Projects currently in progress (links coming as each one launches):
 
 <div align="center">
 
-**Open to manager-level performance / growth marketing roles — NCR or remote.**
 The fastest way to reach me is right here on GitHub:
 
 [![GitHub](https://img.shields.io/badge/GitHub-Pankajsinghbargali-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pankajsinghbargali)
