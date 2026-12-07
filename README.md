@@ -78,10 +78,6 @@ Projects currently in progress (links coming as each one launches):
 | Project | What it is |
 |---|---|
 | 🎨 **Kuraa — Studio of Art Gallery** | An online art gallery storefront for original paintings |
-| 🧮 **CalcStack** | A suite of free online calculators |
-| 📈 **IPO & Market Master Sheet** | A personal Indian IPO & stock-market tracker with daily updates |
-| 🎯 **AI Job Radar** | A job-hunting dashboard that tracks and scores marketing roles |
-| 📊 **Skill Gap & Salary Report** | A data report mapping marketing skills to market salary bands |
 
 ---
 
