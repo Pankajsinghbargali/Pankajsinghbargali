@@ -23,13 +23,15 @@
 
 ## 🌈 👋 About Me
 
-I'm **Pankaj Singh** — a performance & growth marketer in digital marketing **since 2018**, working across **luxury real estate, travel and B2B**.
+I'm **Pankaj Singh** — a **performance & growth marketer** in digital marketing **since 2018**, working across **luxury real estate, travel and B2B**.
 
-My work sits at the intersection of paid media, funnels, analytics — and now **AI**. I plan, launch and scale campaigns on Meta & Google, optimise the full journey from click to repeat revenue, and I'm actively rebuilding my marketing workflows to be **AI-first**: agents, automation and prompt systems doing the repetitive work, so strategy and creative get the human hours.
-
+- I plan, launch and scale campaigns on **Meta & Google** end to end — prospecting, remarketing, creative, landing pages and the full funnel, from click to repeat revenue.
+- I handle **analytics & attribution** end to end: **GA4, GTM and Looker Studio** dashboards — spend tracked through to revenue.
+- I work across **CRM & lifecycle**: **HubSpot, Zoho CRM, Mailchimp & Klaviyo** — nurture, retention and repeat revenue.
+- I support **SEO & content**: **SEMrush & Surfer SEO** — organic growth alongside paid.
+- I'm rebuilding my marketing workflows to be **AI-first**: agents, automation and prompt systems doing the repetitive work, so strategy and creative get the human hours.
 - 🎓 **MBA (Marketing)** + **BCA** — a marketer who is comfortable with data, dashboards and a bit of code
 - 📍 Based in **India**
-- 🤖 Learning AI in public — agents, automation and LLM workflows, applied to real marketing problems
 - 💡 I care about the full funnel: click → lead → customer → repeat revenue
 
 ---
@@ -67,21 +69,33 @@ Marketing is being rewired by AI, and I'm rebuilding how I work around it. This 
 | 🧲 **Funnels & CRO** | Landing pages, lead magnets and journeys built to convert, not just to click |
 | 📊 **Analytics & Attribution** | GA4, GTM, Looker Studio dashboards — spend tracked through to revenue |
 | 💬 **CRM & Lifecycle** | HubSpot, Zoho CRM, Mailchimp & Klaviyo — nurture, retention and repeat revenue |
-| 🌱 **SEO & Content Support** | SEMrush & Surfer SEO — organic growth alongside paid |
+| 🌱 **SEO & Website Performance** | SEMrush & Surfer SEO — keyword research, content strategy and organic growth alongside paid |
+| 🛠️ **Digital Marketing Tools** | Meta Ads Manager · Meta Pixel · Google Ads · GA4 · GTM · Looker Studio |
+| 🤖 **AI-Assisted Execution** | AI agents, automation pipelines and prompt workflows across research, reporting, ad copy and content |
 
-### 🧰 Marketing Toolbox
+## 🧰 Digital Marketing Stack
 
-![Meta Ads](https://img.shields.io/badge/Meta_Ads-0082FB?style=for-the-badge&logo=meta&logoColor=white)
+| Stack | Tools |
+|---|---|
+| 🎯 **Paid Media** | Meta Ads · Google Ads |
+| 📊 **Analytics & Attribution** | GA4 · Google Tag Manager · Looker Studio |
+| 💬 **CRM & Lifecycle** | HubSpot · Zoho CRM · Mailchimp · Klaviyo |
+| 🌱 **SEO & Content** | SEMrush · Surfer SEO |
+
+## 🔍 SEO & Digital Marketing Tools
+
+![Meta Ads Manager](https://img.shields.io/badge/Meta_Ads_Manager-0866FF?style=for-the-badge&logo=meta&logoColor=white)
+![Meta Pixel](https://img.shields.io/badge/Meta_Pixel-0064E0?style=for-the-badge&logo=meta&logoColor=white)
 ![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white)
 ![GA4](https://img.shields.io/badge/Google_Analytics_4-F9AB00?style=for-the-badge&logo=googleanalytics&logoColor=white)
 ![GTM](https://img.shields.io/badge/Google_Tag_Manager-246FDB?style=for-the-badge&logo=googletagmanager&logoColor=white)
 ![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+![SEMrush](https://img.shields.io/badge/SEMrush-FF642D?style=for-the-badge&logo=semrush&logoColor=white)
+![Surfer SEO](https://img.shields.io/badge/Surfer_SEO-7C4DFF?style=for-the-badge)
 ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
 ![Zoho CRM](https://img.shields.io/badge/Zoho_CRM-E42527?style=for-the-badge&logo=zoho&logoColor=white)
 ![Mailchimp](https://img.shields.io/badge/Mailchimp-FFE01B?style=for-the-badge&logo=mailchimp&logoColor=black)
 ![Klaviyo](https://img.shields.io/badge/Klaviyo-602D53?style=for-the-badge&logo=klaviyo&logoColor=white)
-![SEMrush](https://img.shields.io/badge/SEMrush-FF642D?style=for-the-badge&logo=semrush&logoColor=white)
-![Surfer SEO](https://img.shields.io/badge/Surfer_SEO-7C4DFF?style=for-the-badge)
 
 ---
 
@@ -120,14 +134,14 @@ Marketing is being rewired by AI, and I'm rebuilding how I work around it. This 
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
 <div align="center">
 
-The fastest way to reach me is right here on GitHub:
-
 [![GitHub](https://img.shields.io/badge/GitHub-Pankajsinghbargali-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pankajsinghbargali)
 [![Bargali AI](https://img.shields.io/badge/Bargali_AI-bargali.ai.studio-DD2476?style=for-the-badge)](https://bargali.ai.studio)
+[![Email](https://img.shields.io/badge/Email-pankajsinghbargali@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pankajsinghbargali@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Bargali_AI-4A00E0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bargali.ai.studio)
 
 </div>
 
