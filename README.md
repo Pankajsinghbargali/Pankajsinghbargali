@@ -139,6 +139,20 @@ _Full guide with verified pricing (checked 7 Dec 2026) lives in my `marketing-sk
 
 ---
 
+## 📦 My Repositories
+
+Open-source systems I'm building in the open — real workflows from real campaign work, not theory.
+
+| Repo | What it is |
+|---|---|
+| 🚀 [marketing-skills-for-marketers](https://github.com/Pankajsinghbargali/marketing-skills-for-marketers) | Original marketing skills for AI agents — SEO, ads, CRO, copy, analytics, automation and more, with a verified tools guide |
+| 🏠 [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation) | Complete real-estate automation — WhatsApp flows, call flows, listing verification, image standards and n8n workflows |
+| 📱 [social-media-automation](https://github.com/Pankajsinghbargali/social-media-automation) | Social media automation — playbooks, best tools, and workflows across Instagram, LinkedIn, Facebook, YouTube and X |
+
+⭐ Star a repo to follow along — more systems landing as I build them.
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
