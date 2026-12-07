@@ -205,19 +205,7 @@ Open-source systems I'm building in the open — real workflows from real campai
 
 ## 📊 GitHub Stats
 
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pankajsinghbargali&theme=radical" alt="GitHub Profile Details"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Pankajsinghbargali&theme=radical" alt="Top Languages"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pankajsinghbargali&theme=radical" alt="GitHub Stats"/>
-
-</div>
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Pankajsinghbargali&theme=radical)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
+🚀 **7 public repositories** — building marketing systems in the open, one repo at a time. ⭐ Star a repo from **My Repositories** above to follow along.
 
 ---
 
