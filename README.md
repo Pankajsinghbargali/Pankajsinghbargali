@@ -242,6 +242,7 @@ Ye saara open-source kaam unki help ke bina possible nahi hota.
 [![Facebook](https://img.shields.io/badge/Facebook-Pankaj_Singh_Bargali-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/pankajsinghbargali/)
 [![Facebook Page](https://img.shields.io/badge/Facebook_Page-Official-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/official.pankajsinghbargali/)
 [![Pinterest](https://img.shields.io/badge/Pinterest-bargalipankaj-E60023?style=for-the-badge&logo=pinterest&logoColor=white)](https://ar.pinterest.com/bargalipankaj/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pankaj_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pankajsinghbargali)
 
 </div>
 
