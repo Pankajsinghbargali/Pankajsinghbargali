@@ -213,6 +213,20 @@ Open-source systems I'm building in the open — real workflows from real campai
 
 </div>
 
+<div align="center">
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=Pankajsinghbargali&theme=radical)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
+
+---
+
+## 🙌 Huge Shoutout
+
+🙌 Huge Shoutout to My Brothers — [Bharat Singh](https://github.com/imbharat420) & [Techh Jork](https://github.com/techhjork) — the tech brains behind the scenes who patiently explain every tech bit to me and helped make all of this happen. Go follow them! ⭐
+
+Ye saara open-source kaam unki help ke bina possible nahi hota.
+
 ---
 
 ## 🤝 Connect With Me
