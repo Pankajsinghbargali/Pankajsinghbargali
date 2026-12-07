@@ -238,6 +238,10 @@ Ye saara open-source kaam unki help ke bina possible nahi hota.
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/918607745499)
 [![Email](https://img.shields.io/badge/Email-pankajsinghbargali@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pankajsinghbargali@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Bargali_AI-4A00E0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bargali.ai.studio)
+[![X](https://img.shields.io/badge/X-@BargaliPankaj-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/BargaliPankaj)
+[![Facebook](https://img.shields.io/badge/Facebook-Pankaj_Singh_Bargali-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/pankajsinghbargali/)
+[![Facebook Page](https://img.shields.io/badge/Facebook_Page-Official-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/official.pankajsinghbargali/)
+[![Pinterest](https://img.shields.io/badge/Pinterest-bargalipankaj-E60023?style=for-the-badge&logo=pinterest&logoColor=white)](https://ar.pinterest.com/bargalipankaj/)
 
 </div>
 
