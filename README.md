@@ -212,7 +212,7 @@ Open-source systems I'm building in the open — real workflows from real campai
 ## 🙌 Huge Shoutout
 
 <p align="center">
-  <img src="https://media.giphy.com/media/1xVhhfrZNVv2AEaYF6/giphy.gif" width="350" alt="Celebration — huge shoutout to my brothers"/>
+  <img src="https://media.giphy.com/media/1xVhhfrZNVv2AEaYF6/giphy-downsized-medium.gif" width="350" alt="Celebration — huge shoutout to my brothers"/>
 </p>
 
 
