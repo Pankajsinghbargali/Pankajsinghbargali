@@ -153,6 +153,36 @@ Open-source systems I'm building in the open — real workflows from real campai
 
 ---
 
+## 🎓 Certifications
+
+From my LinkedIn profile, newest first. Where a credential link exists, **Verify** opens the issuer's own verification page.
+
+| Certification | Issuer | Issued | Verify |
+|---|---|---|---|
+| Get started with data-driven marketing | Meta | Sep 2026 | [Verify](https://www.facebookblueprint.com/student/award/oTVTFjkPBvANPQPajjzhGUHy) |
+| AI Tools Workshop | Be10x | Sep 2026 | [Verify](https://certx.in/certificate/0270772f-3809-4400-b29b-1e1c61cd09971728659) |
+| Cracking Meta & Google Ads 2026 - Data, Automation & Attribution | WsCube Tech | Aug 2026 | [Verify](https://www.wscubetech.com/verify-certificate/F6JU2WS2026M5991579727) |
+| Booming Digital Marketing Career in AI Era | WsCube Tech | Aug 2026 | [Verify](https://www.wscubetech.com/verify-certificate/ONQI3WS2026M6126113556) |
+| How to Build an AI Agent from Scratch | WsCube Tech | Aug 2026 | [Verify](https://www.wscubetech.com/verify-certificate/U5MZJWS2026M6126962714) |
+| Optimize your campaign with Meta Advantage+ | Meta | Aug 2026 | [Verify](https://www.facebookblueprint.com/student/award/gxnLxqZufpVyqXKFaLbXHYo8) |
+| Facebook & Instagram Ads Workshop | Skill Nation | Jun 2026 | [Verify](https://certificate.navinparmar.in/verification.html?certid=NP-5FB755&name=Pankaj%20Singh&workshop=Facebook%20Ads&date=19%20June%202026) |
+| Winning Meta Ads in the Al Era | WsCube Tech | Apr 2026 | — |
+| AI Tools Workshop | Be10x | Nov 2025 | [Verify](https://certx.in/certificate/0270772f-3809-4400-b29b-1e1c61cd0997795865) |
+| Data Science Fundamentals | Scaler | Mar 2025 | [Verify](https://moonshot.scaler.com/s/sl/qGTgYPLXbT) |
+| AI for Engineers | Outskill | Mar 2025 | [Verify](https://s3.ap-south-1.amazonaws.com/assets.growthschool.io/certificates/a2d3b2be-900c-456f-b978-efbf10503bdd_cert.pdf) |
+| Generative AI Mastermind By Outskill | Outskill | Mar 2025 | [Verify](https://s3.ap-south-1.amazonaws.com/assets.growthschool.io/certificates/b7e66157-7563-42e3-ae1c-f5db0ca288ef_cert.pdf) |
+| Digital Marketing for SMBs with Greg Gifford | Semrush | Apr 2024 | [Verify](https://static.semrush.com/academy/certificates/0dce1f77c2/pankaj-singh_2.pdf) |
+| Be A Master Of Canva With New Tricks, Basics To Advance | Udemy | Apr 2024 | [Verify](https://www.udemy.com/certificate/UC-617a4ec3-d2cd-4a7c-95cd-99a651f91283/) |
+| Introducción a la Inteligencia Artificial | Great Learning | Apr 2024 | [Verify](https://verify.mygreatlearning.com/verify/IILMZTQC) |
+| Google Ads - Measurement Certification | Skillshop | Mar 2024 | [Verify](https://skillshop.credential.net/b6c83b51-0b6a-40d5-8abd-e43c95a8ccd4) |
+| ChatGPT 101 | GrowthSchool | Aug 2023 | [Verify](https://s3.ap-south-1.amazonaws.com/assets.growthschool.io/certificates/4e1e778b-9274-48eb-9d42-db0d36ae9d14_cert.pdf) |
+| Digital Marketing Course | Digital Scholar | Mar 2021 | [Verify](https://digital-scholar.verified.cv/en/verify/25615215193561) |
+| Digital Marketing Day | Digital Scholar | Dec 2020 | [Verify](https://digital-scholar.verified.cv/en/verify/31157130546344) |
+| Instagram marketing | Digital Scholar | Nov 2020 | [Verify](https://verified.cv/verify/288671829044) |
+| Fundamentals of digital marketing | Google | Jun 2020 | — |
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
