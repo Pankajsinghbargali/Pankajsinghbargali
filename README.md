@@ -112,8 +112,9 @@ Marketing is being rewired by AI, and I'm rebuilding how I work around it. This 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Pankajsinghbargali&show_icons=true&theme=radical&hide_border=false&include_all_commits=true&count_private=true" height="170" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pankajsinghbargali&layout=compact&theme=radical&hide_border=false" height="170" alt="Top Languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pankajsinghbargali&theme=radical" alt="GitHub Profile Details"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Pankajsinghbargali&theme=radical" alt="Top Languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pankajsinghbargali&theme=radical" alt="GitHub Stats"/>
 
 </div>
 
