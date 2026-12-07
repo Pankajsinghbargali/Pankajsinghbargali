@@ -181,7 +181,7 @@ Open-source systems I'm building in the open — real workflows from real campai
 | Cracking Meta & Google Ads 2026 - Data, Automation & Attribution | ![WsCube Tech](https://img.shields.io/badge/WsCube_Tech-F26522?style=flat) | 2026 | [Verify](https://www.wscubetech.com/verify-certificate/F6JU2WS2026M5991579727) |
 | Optimize your campaign with Meta Advantage+ | ![Meta](https://img.shields.io/badge/Meta-0866FF?style=flat&logo=meta&logoColor=white) | 2026 | [Verify](https://www.facebookblueprint.com/student/award/gxnLxqZufpVyqXKFaLbXHYo8) |
 | Facebook & Instagram Ads Workshop | ![Skill Nation](https://img.shields.io/badge/Skill_Nation-087F5B?style=flat) | 2026 | [Verify](https://certificate.navinparmar.in/verification.html?certid=NP-5FB755&name=Pankaj%20Singh&workshop=Facebook%20Ads&date=19%20June%202026) |
-| Winning Meta Ads in the Al Era | ![WsCube Tech](https://img.shields.io/badge/WsCube_Tech-F26522?style=flat) | 2026 | — |
+| Winning Meta Ads in the AI Era | ![WsCube Tech](https://img.shields.io/badge/WsCube_Tech-F26522?style=flat) | 2026 | — |
 | Google Ads - Measurement Certification | ![Skillshop](https://img.shields.io/badge/Skillshop-34A853?style=flat) | 2024 | [Verify](https://skillshop.credential.net/b6c83b51-0b6a-40d5-8abd-e43c95a8ccd4) |
 
 ### 📈 Digital Marketing & Strategy
